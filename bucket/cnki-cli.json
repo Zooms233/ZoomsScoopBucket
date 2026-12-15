@@ -5,7 +5,7 @@
     "license": "MIT",
     "notes": [
         "知网对检索站点实施滑块验证，需注入浏览器 cookie 建立会话：cnki auth login --cookie-string '...' 或 --from-curl",
-        "会话存于 ~/.config/cnki-cli/session.json，失效时用 cnki auth status --probe 检查"
+        "会话存于 %APPDATA%\\cnki-cli\\session.json，失效时用 cnki auth status --probe 检查"
     ],
     "architecture": {
         "64bit": {
